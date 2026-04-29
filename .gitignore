@@ -1,0 +1,139 @@
+# ==========================================
+# Maven
+# ==========================================
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ==========================================
+# Spring Boot
+# ==========================================
+*.pid
+*.pid.lock
+spring.log
+
+# ==========================================
+# IntelliJ IDEA
+# ==========================================
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+# ==========================================
+# Eclipse / STS
+# ==========================================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# ==========================================
+# NetBeans
+# ==========================================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# ==========================================
+# VS Code
+# ==========================================
+.vscode/
+*.code-workspace
+
+# ==========================================
+# OS — macOS
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ==========================================
+# OS — Windows
+# ==========================================
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# ==========================================
+# OS — Linux
+# ==========================================
+*~
+.nfs*
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+log/
+
+# ==========================================
+# Secrets / Credenciales — NUNCA subir
+# ==========================================
+*.env
+.env
+.env.*
+application-secret.properties
+application-prod.properties
+application-production.properties
+secrets.yml
+secrets.yaml
+*.p12
+*.jks
+*.keystore
+*.truststore
+
+# ==========================================
+# H2 Database persistida en disco (si aplica)
+# ==========================================
+*.db
+*.mv.db
+*.trace.db
+
+# ==========================================
+# Archivos temporales / basura general
+# ==========================================
+*.tmp
+*.temp
+*.swp
+*.bak
+*.orig
+*.rej
+.cache/
